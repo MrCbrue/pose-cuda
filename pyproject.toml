@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pose-cuda"
+version = "1.0.0"
+description = "Multi-person pose estimation and position tracking accelerated on NVIDIA GPUs via ONNX Runtime CUDA and TensorRT"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [
+    { name = "MrCbrue" },
+]
+keywords = [
+    "pose-estimation",
+    "nvidia",
+    "cuda",
+    "tensorrt",
+    "onnxruntime",
+    "yolo11-pose",
+    "computer-vision",
+    "skeleton-tracking",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Multimedia :: Video",
+]
+dependencies = [
+    "onnxruntime-gpu[cuda,cudnn]>=1.21.0",
+    "opencv-python>=4.9.0",
+    "numpy>=1.26.0",
+    "pillow>=10.0.0",
+]
+
+[project.optional-dependencies]
+tensorrt = [
+    "tensorrt>=10.0.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "build>=1.2.0",
+]
+
+[project.scripts]
+pose-cuda = "pose_cuda.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pose_cuda*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

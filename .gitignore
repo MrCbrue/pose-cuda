@@ -1,0 +1,55 @@
+# Local Colab scratch clone (excluded from GitHub release)
+clone_for_colab/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Python bytecode, packaging, and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.whl
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Downloaded ONNX/PyTorch weights and compiled TensorRT engine caches
+models/*.onnx
+models/*.onnx.tmp
+models/*.pt
+models/*.engine
+trt_cache/
+
+# Generated videos, snapshots, profiler dumps, and pose exports
+outputs/
+onnxruntime_profile__*.json
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.m4v
+*.json
+*.jsonl
+*.ndjson
+!tests/**/*.json
+
+# Environment secrets and IDE / OS files
+.env
+.env.*
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini

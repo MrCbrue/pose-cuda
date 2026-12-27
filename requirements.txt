@@ -1,0 +1,6 @@
+# Default installation for NVIDIA GPUs (Windows & Linux)
+# Pulls matching CUDA & cuDNN runtime libraries via pip (no manual CUDA Toolkit install required).
+onnxruntime-gpu[cuda,cudnn]>=1.21.0
+opencv-python>=4.9.0
+numpy>=1.26.0
+pillow>=10.0.0

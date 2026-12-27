@@ -1,0 +1,5 @@
+# Pinned CUDA 12 + cuDNN 9 installation for NVIDIA drivers that do not yet support CUDA 13
+onnxruntime-gpu[cuda,cudnn]==1.24.4
+opencv-python>=4.9.0
+numpy>=1.26.0
+pillow>=10.0.0
